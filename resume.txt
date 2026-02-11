@@ -1,0 +1,88 @@
+Here’s a **mock resume** for a **Computer Science / Software Engineering student**. You can customize it according to your specific skills, projects, and goals.
+
+---
+
+### 📄 **Mock Resume – Software Developer (Entry-Level)**
+
+**Name:** Shreya S. V. S
+**Phone:** +91-98765-43210
+**Email:** [shreya.svs@email.com](mailto:shreya.svs@email.com)
+**LinkedIn:** linkedin.com/in/shreyasvs
+**GitHub:** github.com/shreyasvs
+**Portfolio:** shreyasvs.dev
+
+---
+
+### 🎓 **Education**
+
+**Bachelor of Technology in Computer Science Engineering**
+ABC Institute of Technology, Bangalore
+*Aug 2022 – May 2026*
+
+* CGPA: 8.6 / 10
+* Relevant Coursework: Data Structures, Algorithms, Operating Systems, DBMS, Computer Networks, Artificial Intelligence
+
+---
+
+### 💻 **Technical Skills**
+
+* **Languages:** Python, Java, JavaScript, C++
+* **Web Technologies:** HTML, CSS, React.js, Node.js, Express.js
+* **Databases:** MongoDB, MySQL
+* **Tools:** Git, VS Code, Postman, Figma, Docker (Basics)
+
+---
+
+### 👩‍💻 **Projects**
+
+**1. Career Roadmap AI Website** – *Hackathon Project*
+
+* Used OpenAI API + React to suggest career paths based on user input
+* Integrated CrewAI and MCP server with multi-agent system for recommendations
+* Deployed on Vercel
+
+**2. Virtual Herbal Garden**
+
+* Interactive educational platform built with Three.js and React
+* Showcases medicinal plants with hover animations and detailed pop-ups
+* Includes voice-guided navigation and multilingual support
+
+**3. Music & Arts Website**
+
+* Features playable virtual piano, rare instruments gallery, and audio quizzes
+* Used HTML/CSS/JavaScript and hosted on GitHub Pages
+
+---
+
+### 🧠 **Certifications**
+
+* **AI for Everyone** – Coursera, by Andrew Ng
+* **Responsive Web Design** – freeCodeCamp
+* **Git & GitHub Essentials** – Udemy
+
+---
+
+### 🏆 **Achievements**
+
+* Finalist – She Codes Hackathon at REVA University (2024)
+* Winner – Internal Project Expo (2023) for Traffic Automation using AI
+
+---
+
+### 🗣️ **Soft Skills**
+
+* Strong Communication
+* Team Collaboration
+* Creative Problem-Solving
+* Adaptability
+
+---
+
+### 📬 **Languages**
+
+* English – Fluent
+* Hindi – Fluent
+* Kannada – Native
+
+---
+

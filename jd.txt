@@ -1,0 +1,57 @@
+Sure! Here's a **sample job description** for a **Software Engineer (AI + Full-Stack Developer)** role that matches the kind of work you've been doing (AI integration, MCP server, Web development, Career Guidance platforms, etc.):
+
+---
+
+### 🧑‍💻 **Job Title:** AI-Powered Full-Stack Software Engineer
+
+**Location:** Bangalore, India (Hybrid)
+**Experience:** 0–2 Years (Entry Level)
+**Job Type:** Full-Time
+
+---
+
+### **Job Description**
+
+We are looking for a passionate **Full-Stack Software Engineer** with a strong interest in **AI technologies and intelligent systems**. You will be part of a dynamic team that builds smart, scalable, and impactful platforms for career guidance, traffic automation, virtual education, and more.
+
+---
+
+### **Responsibilities**
+
+* Develop and maintain full-stack applications using **React.js**, **Node.js**, and **MongoDB**
+* Integrate **AI agents** using frameworks like **CrewAI**, **LangChain**, or **OpenAI API**
+* Build and manage RESTful APIs and microservices for real-time data communication (e.g., via MCP protocol)
+* Design and implement intelligent user experiences (chat interfaces, decision-making agents, recommendation systems)
+* Deploy and monitor applications using **Vercel**, **Render**, or **Docker**
+* Collaborate with cross-functional teams on product planning, UI/UX design, and system architecture
+* Participate in hackathons, contribute to documentation, and conduct code reviews
+
+---
+
+### **Requirements**
+
+* Bachelor’s degree in Computer Science, Engineering, or related field (or final-year student)
+* Hands-on experience in **JavaScript (React)**, **Python**, and **APIs**
+* Exposure to AI tools like **OpenAI**, **LangChain**, or **MCP integration**
+* Good understanding of **Databases (MongoDB, SQL)** and **Version Control (Git)**
+* Projects involving AI/ML, virtual platforms, or intelligent agents
+* Strong problem-solving skills and a collaborative mindset
+
+---
+
+### **Preferred (Bonus)**
+
+* Experience building a **Career Roadmap or Recommendation System**
+* Familiarity with **3D interfaces (Three.js)** or **Voice Interfaces**
+* Understanding of **prompt engineering**, **multi-agent coordination**, or **traffic system automation**
+
+---
+
+### **Why Join Us?**
+
+* Opportunity to work on real-world impact projects
+* Collaborative, young team that values innovation and creativity
+* Flexible work setup and access to latest AI tech tools
+* Mentorship and growth opportunities
+
+

@@ -1,0 +1,56 @@
+
+--- SKILL ANALYSIS ---
+Technical Skills: api, c++, css, docker, express, git, github, html, java, javascript, mongodb, mysql, node.js, python, react, sql
+Soft Skills: communication, creative, problem-solving
+Domain Skills: api, automation, responsive, ui
+
+--- ATS-OPTIMIZED RESUME ---
+Here’s a **mock resume** for a **Computer Science / Software Engineering student**. You can customize it according to your specific skills, projects, and goals.
+Email: shreya.svs@email.com
+
+PROFESSIONAL SUMMARY
+Experienced professional with a strong background in software development and project delivery.
+Adept at leveraging modern technologies to build scalable and efficient solutions.
+Key skills aligned with target role: api, docker, git, java, javascript
+
+TECHNICAL SKILLS
+• Programming Languages: Api, C++, Css, Docker, Express, Git
+• Frameworks & Tools: Github, Html, Java, Javascript, Mongodb, Mysql
+• Databases & Cloud: Node.Js, Python, React, SQL
+• Development Practices: Api, Automation, Responsive, Ui
+
+PROFESSIONAL EXPERIENCE
+
+Software Developer | Tech Solutions Inc. | 20XX - Present
+• Developed and maintained full-stack web applications, improving user engagement by X%.
+• Implemented robust backend APIs, supporting high-traffic user interactions.
+• Collaborated with cross-functional teams to define, design, and ship new features.
+• Participated in code reviews, ensuring high code quality and adherence to best practices.
+
+
+EDUCATION
+B.S. in Computer Science | University Name | 20XX
+
+CORE COMPETENCIES
+• Communication, Creative, Problem-Solving, Api, Automation, Responsive, Ui
+
+=== ATS OPTIMIZATION FEATURES ===
+✓ Standard section headers for ATS parsing
+✓ Keyword optimization based on job requirements
+✓ Quantified achievements and metrics (where provided or templated)
+✓ Clean, professional formatting
+✓ Relevant technical skills prominently displayed
+✓ Action-oriented bullet points
+
+--- JOB MATCHING ANALYSIS ---
+Job Keywords Found in Resume: 13 matches detected
+Matched Skills: api, docker, git, java, javascript, mongodb, node.js, python, react, sql, api, automation, ui
+
+--- OPTIMIZATION RECOMMENDATIONS ---
+✓ Structured with ATS-friendly formatting
+✓ Incorporated relevant keywords from job description
+✓ Quantified achievements where possible (ensure your original resume has these)
+✓ Used action verbs and professional language
+✓ Optimized for keyword scanning systems
+✓ Clear section headers for ATS parsing
+    
